@@ -1,0 +1,31 @@
+1
+00:00:00,300 --> 00:00:09,600
+Every day, people lose money swapping into scam tokens on Solana. The warning signs are on chain, but nobody reads raw chain data. PreSwapCheck does it for you.
+
+2
+00:00:09,800 --> 00:00:16,500
+Paste a token address, and in seconds you get a plain English verdict. This is BONK: score 90, looks OK.
+
+3
+00:00:16,500 --> 00:00:23,500
+Liquidity, pool age, holder concentration and sell pressure come from the CoinGecko API.
+
+4
+00:00:23,500 --> 00:00:30,400
+Mint and freeze authority are read directly from Solana. Both renounced, exactly what you want.
+
+5
+00:00:30,800 --> 00:00:42,400
+Now a fresh token, minutes old. Score 34: high risk. Thin liquidity, a brand new pool, almost no trading. PreSwapCheck says it plainly: most people should not swap into this.
+
+6
+00:00:42,800 --> 00:00:51,000
+And here is a subtler case. Bridged ZEC looks established, but its mint authority is still active. Someone can create unlimited new tokens.
+
+7
+00:00:51,000 --> 00:00:59,900
+The score drops to 71: be careful. That one check, read live from the chain, changes the decision.
+
+8
+00:01:00,200 --> 00:01:05,600
+Every point is explained. No black box. PreSwapCheck: check before you swap.

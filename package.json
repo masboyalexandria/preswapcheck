@@ -1,0 +1,1 @@
+{"description":"PreSwapCheck — paste a Solana token address, get a plain-English safety verdict before you swap. CoinGecko API + Solana RPC.","engines":{"node":">=18"},"name":"preswapcheck","private":true,"scripts":{"dev":"node test/dev-server.mjs","test":"node test/run-tests.mjs","test:unit":"node test/unit-tests.mjs"},"type":"module","version":"1.0.0"}

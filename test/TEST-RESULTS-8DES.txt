@@ -1,0 +1,114 @@
+
+> preswapcheck@1.0.0 test
+> node test/run-tests.mjs
+
+
+=== BONK (established memecoin) ===
+  Bonk (Bonk) — score 90/100 → Looks OK
+  No serious red flags. A few minor things to be aware of below.
+   ✓ Liquidity: $1.30M total (0 pts) [CoinGecko]
+   ✓ Pool age: 3.9 years old (0 pts) [CoinGecko]
+   ✓ Mint authority: Renounced ✓ (0 pts) [Solana RPC]
+   ✓ Freeze authority: Renounced ✓ (0 pts) [Solana RPC]
+   ! Holder concentration: 40.8% in top 10 (-10 pts) [CoinGecko]
+   ✓ Sell pressure (24h): 54% sells (0 pts) [CoinGecko]
+   ✓ CoinGecko GT Score: 59 / 100 (0 pts) [CoinGecko]
+  ✓ verdict in expected set ["ok","caution"]
+  ✓ authority claims match chain (mint active=false, freeze active=false)
+  ✓ both data sources live (CG=live, RPC=live, agreement=true)
+
+=== USDC (regulated stablecoin) ===
+  USD Coin (USDC) — score 90/100 → Looks OK
+  No serious red flags. A few minor things to be aware of below.
+   ✓ Liquidity: $296.47M total (0 pts) [CoinGecko]
+   ✓ Pool age: 7.3 months old (0 pts) [CoinGecko]
+   ✓ Mint authority: Active (stablecoin) (0 pts) [Solana RPC]
+   ✓ Freeze authority: Active (stablecoin) (0 pts) [Solana RPC]
+   ! Holder concentration: 40.3% in top 10 (-10 pts) [CoinGecko]
+   ✓ Sell pressure (24h): 50% sells (0 pts) [CoinGecko]
+   ✓ CoinGecko GT Score: 79 / 100 (0 pts) [CoinGecko]
+  ✓ verdict in expected set ["ok","caution"]
+  ✓ authority claims match chain (mint active=true, freeze active=true)
+  ✓ both data sources live (CG=live, RPC=live, agreement=true)
+
+=== Wrapped SOL ===
+  Wrapped SOL (SOL) — score 80/100 → Looks OK
+  No serious red flags. A few minor things to be aware of below.
+   ✓ Liquidity: $16.05B total (0 pts) [CoinGecko]
+   ✓ Pool age: 7.3 months old (0 pts) [CoinGecko]
+   ✓ Mint authority: Renounced ✓ (0 pts) [Solana RPC]
+   ✓ Freeze authority: Renounced ✓ (0 pts) [Solana RPC]
+   ! Holder concentration: 59.5% in top 10 (-10 pts) [CoinGecko]
+   ✕ Sell pressure (24h): 68% sells (-10 pts) [CoinGecko]
+   ✓ CoinGecko GT Score: 90 / 100 (0 pts) [CoinGecko]
+  ✓ verdict in expected set ["ok","caution"]
+  ✓ authority claims match chain (mint active=false, freeze active=false)
+  ✓ both data sources live (CG=live, RPC=live, agreement=true)
+
+=== JUP (established DeFi) ===
+  Jupiter (JUP) — score 82/100 → Looks OK
+  No serious red flags. A few minor things to be aware of below.
+   ✓ Liquidity: $3.13M total (0 pts) [CoinGecko]
+   ✓ Pool age: 2.8 years old (0 pts) [CoinGecko]
+   ✓ Mint authority: Renounced ✓ (0 pts) [Solana RPC]
+   ✓ Freeze authority: Renounced ✓ (0 pts) [Solana RPC]
+   ✕ Holder concentration: 64.7% in top 10 (-18 pts) [CoinGecko]
+   ✓ Sell pressure (24h): 47% sells (0 pts) [CoinGecko]
+   ✓ CoinGecko GT Score: 90 / 100 (0 pts) [CoinGecko]
+  ✓ verdict in expected set ["ok","caution"]
+  ✓ authority claims match chain (mint active=false, freeze active=false)
+  ✓ both data sources live (CG=live, RPC=live, agreement=true)
+
+=== BLUEDOGE (fresh pump.fun, thin liquidity) ===
+  BLUE DOGE (BLUEDOGE) — score 16/100 → High risk
+  Serious red flags. Most people should not swap into this token.
+   ✕ Liquidity: $430.84 total (-35 pts) [CoinGecko]
+   ✕ Pool age: 7 minutes old (-25 pts) [CoinGecko]
+   ✓ Mint authority: Renounced ✓ (0 pts) [Solana RPC]
+   ✓ Freeze authority: Renounced ✓ (0 pts) [Solana RPC]
+   ! Holder concentration: No data (-10 pts) [CoinGecko]
+   ! Sell pressure (24h): 16 trades/24h (-6 pts) [CoinGecko]
+   ! CoinGecko GT Score: 20 / 100 (-8 pts) [CoinGecko]
+  ✓ verdict in expected set ["high_risk","caution"]
+  ✓ authority claims match chain (mint active=false, freeze active=false)
+  ✓ both data sources live (CG=live, RPC=live, agreement=true)
+
+=== ZEC bridged (mint authority ACTIVE) ===
+  Zcash (ZEC) — score 71/100 → Be careful
+  Tradeable, but go in with your eyes open — read the warnings below first.
+   ✓ Liquidity: $6.36M total (0 pts) [CoinGecko]
+   ✓ Pool age: 13.7 months old (0 pts) [CoinGecko]
+   ✕ Mint authority: Still active ⚠️ (-25 pts) [Solana RPC]
+   ✓ Freeze authority: Renounced ✓ (0 pts) [Solana RPC]
+   ! Holder concentration: 36.7% in top 10 (-4 pts) [CoinGecko]
+   ✓ Sell pressure (24h): 50% sells (0 pts) [CoinGecko]
+   ✓ CoinGecko GT Score: 40 / 100 (0 pts) [CoinGecko]
+  ✓ verdict in expected set ["caution","high_risk"]
+  ✓ authority claims match chain (mint active=true, freeze active=false)
+  ✓ both data sources live (CG=live, RPC=live, agreement=true)
+
+=== BITCOINER (Token-2022) ===
+  Bitcoiner (BITCOINER) — score 53/100 → Be careful
+  Tradeable, but go in with your eyes open — read the warnings below first.
+   ✕ Liquidity: $19.2K total (-25 pts) [CoinGecko]
+   ✕ Pool age: 20 hours old (-18 pts) [CoinGecko]
+   ✓ Mint authority: Renounced ✓ (0 pts) [Solana RPC]
+   ✓ Freeze authority: Renounced ✓ (0 pts) [Solana RPC]
+   ! Holder concentration: 30.7% in top 10 (-4 pts) [CoinGecko]
+   ✓ Sell pressure (24h): 42% sells (0 pts) [CoinGecko]
+   ✓ CoinGecko GT Score: 60 / 100 (0 pts) [CoinGecko]
+  ✓ verdict in expected set ["ok","caution","high_risk"]
+  ✓ authority claims match chain (mint active=false, freeze active=false)
+  ✓ both data sources live (CG=live, RPC=live, agreement=null)
+
+=== SUMMARY ===
+  BONK (established memecoin): 90/100 Looks OK
+  USDC (regulated stablecoin): 90/100 Looks OK
+  Wrapped SOL: 80/100 Looks OK
+  JUP (established DeFi): 82/100 Looks OK
+  BLUEDOGE (fresh pump.fun, thin liquidity): 16/100 High risk
+  ZEC bridged (mint authority ACTIVE): 71/100 Be careful
+  BITCOINER (Token-2022): 53/100 Be careful
+
+21 assertions passed, 0 failed
+exit:0

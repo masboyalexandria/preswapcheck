@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PreSwapCheck — check a Solana token before you swap</title>
+<meta name="description" content="Paste a Solana token address and get a plain-English safety verdict: liquidity, pool age, mint & freeze authority, holder concentration and sell pressure. Powered by CoinGecko API and Solana.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛡️</text></svg>">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><span class="shield">🛡️</span> PreSwapCheck</div>
+  <div class="tagline">Solana token safety, in plain English</div>
+</header>
+
+<main>
+  <section class="hero">
+    <h1>Before you swap, check.</h1>
+    <p class="sub">Paste any Solana token address. In seconds you get a clear verdict — is this token safe to buy, or are there red flags? No jargon, no ten-tab dashboards.</p>
+    <form id="checkForm" class="check-form" autocomplete="off">
+      <input id="addressInput" type="text" spellcheck="false" placeholder="Paste a Solana token address…"
+             aria-label="Solana token address" maxlength="44">
+      <button type="submit" id="checkBtn">Check token</button>
+    </form>
+    <div class="chips">
+      <span class="chips-label">Try one:</span>
+      <button class="chip" data-addr="DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263">BONK — established memecoin</button>
+      <button class="chip" data-addr="EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v">USDC — stablecoin</button>
+      <button class="chip" data-addr="JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN">JUP — DeFi token</button>
+      <button class="chip danger" id="riskyChip">A risky fresh token</button>
+    </div>
+    <p class="hint" id="formHint"></p>
+  </section>
+
+  <section id="result" class="result" aria-live="polite"></section>
+
+  <section class="how">
+    <details>
+      <summary>How the score works (no black box)</summary>
+      <div class="how-body">
+        <p>Every token starts at <strong>100</strong>. We subtract points for each risk we find:</p>
+        <ul>
+          <li><strong>Liquidity</strong> under $250K loses points (under $10K: −35). Thin liquidity means selling can crash the price.</li>
+          <li><strong>Pool age</strong> under 30 days loses points (under 1 hour: −25). Most rug pulls happen on day one.</li>
+          <li><strong>Mint authority</strong> still active: −25. Someone can print unlimited new tokens.</li>
+          <li><strong>Freeze authority</strong> still active: −20. Someone can freeze your tokens so you can't sell.</li>
+          <li><strong>Top-10 holders</strong> above 40% loses points (above 80%: −25). Concentrated supply = one whale can dump on you.</li>
+          <li><strong>Sell pressure</strong>: if over 65% of 24h trades are sells: −10.</li>
+          <li><strong>Honeypot flag</strong> from CoinGecko caps the score at 5. Token-2022 permanent delegate: −20.</li>
+        </ul>
+        <p><strong>75–100 Looks OK · 45–74 Be careful · under 45 High risk.</strong> Regulated stablecoins are exempt from the mint/freeze deductions, because issuers legitimately keep those powers. Market data comes from the CoinGecko API; mint/freeze authority is read directly from Solana mainnet and cross-checked.</p>
+      </div>
+    </details>
+  </section>
+</main>
+
+<footer>
+  <p>Market &amp; security data by <a href="https://www.coingecko.com/en/api" target="_blank" rel="noopener">CoinGecko API</a> · Mint state read live from Solana mainnet RPC.</p>
+  <p class="fine">PreSwapCheck is a safety screen, not financial advice. A good score doesn't make a token a good investment — always do your own research.</p>
+</footer>
+
+<script src="/app.js"></script>
+</body>
+</html>
