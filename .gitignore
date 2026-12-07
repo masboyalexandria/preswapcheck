@@ -3,3 +3,7 @@
 node_modules/
 .vercel/
 *.log
+video/*.wav
+video/*.webm
+video/frame-*.png
+video/preswapcheck-demo.mp4
