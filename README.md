@@ -5,7 +5,7 @@
 Every day, people lose money swapping into scam tokens. The warning signs — thin liquidity, a minutes-old pool, an active mint authority, concentrated holders — are all visible in public data, but almost nobody reads raw chain data before buying. PreSwapCheck reads it for you and answers the only question that matters: *is this token safe to buy, or are there red flags?*
 
 - **Live app:** https://preswapcheck-mas-boy1.vercel.app
-- **Demo video:** _(link in the Superteam submission)_
+- **Demo video (67s):** https://github.com/masboyalexandria/preswapcheck/releases/tag/v1.0 _(unlisted YouTube upload pending — see SUBMIT-TEXT.md)_
 - Built for the **Long Tail: Consumer Apps with CoinGecko Data** track (Superteam Earn × CoinGecko), 8–13 Dec 2026.
 
 ![First screen: paste an address, get a verdict](screenshots/1-first-screen-bonk.png)

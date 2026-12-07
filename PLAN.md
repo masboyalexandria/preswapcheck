@@ -27,12 +27,12 @@ PreSwapCheck — paste a Solana token address, get a plain-English safety verdic
 
 ## Build checklist
 - [x] Verify listing + endpoints + key (8 Dec 2026)
-- [ ] App: public/ SPA + api/check.js + lib/ verdict engine
-- [ ] Tests: 5 real tokens incl. 1 risky (mint authority active / thin liquidity), verdicts cross-checked vs RPC
-- [ ] Deploy Vercel (project + env + production deployment), verify live URL end-to-end
-- [ ] GitHub repo masboyalexandria/preswapcheck (public), README with required sections + screenshots
-- [ ] Demo video ≤3 min (Playwright screen capture + TTS narration), upload unlisted YouTube if route exists else file + note
-- [ ] SUBMIT-TEXT.md copy-ready for Superteam (submit via @masboy024 by main agent/Mas)
+- [x] App: public/ SPA + api/check.js + lib/ verdict engine
+- [x] Tests: 7 real tokens incl. risky (thin liquidity/fresh pool) + active mint authority (ZEC) + Token-2022; 21/21 assertions, verdicts cross-checked vs RPC (test/TEST-RESULTS-8DES.txt)
+- [x] Deploy Vercel: https://preswapcheck-mas-boy1.vercel.app (project prj_7ejqh6Hm0xwNZrG8hpyiffs1LZJK, env COINGECKO_API_KEY set, SSO protection disabled, verified live)
+- [x] GitHub repo masboyalexandria/preswapcheck (public), README with required sections + 5 screenshots
+- [x] Demo video 67s (Playwright capture + Kokoro TTS + burned captions): video/preswapcheck-demo.mp4 + GitHub release v1.0 asset. YouTube unlisted upload: no upload route available to the build agent — main agent/Mas to upload and fill {{VIDEO_URL}}
+- [x] SUBMIT-TEXT.md copy-ready for Superteam (submit via @masboy024 by main agent/Mas)
 
 ## Honest odds
 Consumer track is competitive; top-3 maybe 5–12%. Strengths: listing's own idea #1 executed completely, real dual-source data (CoinGecko + chain), judge-runnable in one command, plain-language UX for crypto newcomers. No capital, no KYC, no live presentation.

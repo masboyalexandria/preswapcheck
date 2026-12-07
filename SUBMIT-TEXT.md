@@ -23,7 +23,8 @@ https://github.com/masboyalexandria/preswapcheck
 
 **Demo video** (≤3 min, unlisted YouTube)
 ```
-{{VIDEO_URL — fill after upload; file: video/preswapcheck-demo.mp4}}
+{{VIDEO_URL — upload video/preswapcheck-demo.mp4 (67s, 3.6MB) unlisted, then paste URL here.
+Interim public copy: https://github.com/masboyalexandria/preswapcheck/releases/tag/v1.0}}
 ```
 
 **Tweet / build-in-public link** (optional, prepared)
